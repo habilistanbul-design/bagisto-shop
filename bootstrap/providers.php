@@ -67,7 +67,7 @@ return [
     FPCServiceProvider::class,
     GDPRServiceProvider::class,
     ImageCacheServiceProvider::class,
-    InstallerServiceProvider::class,
+    // InstallerServiceProvider::class,
     InventoryServiceProvider::class,
     MagicAIServiceProvider::class,
     MarketingServiceProvider::class,
